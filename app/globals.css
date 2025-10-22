@@ -1,0 +1,30 @@
+@import "tailwindcss";
+/* @import "tw-animate-css"; */
+
+/* @custom-variant dark (&:is(.dark *)); */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: black;
+  --foreground: white;
+  
+}
+
+.dark {
+  --background: black;
+  --foreground: white;
+  
+}
+
+@layer base {
+ 
+  body {
+    @apply bg-background text-foreground;
+  }
+}
